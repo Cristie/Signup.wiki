@@ -1,4 +1,4 @@
-Welcome to the [Signup](https://github.com/Cristie/Signup) wiki.
+Welcome to the https://github.com/Cristie/Signup[Signup] wiki.
 
 [Unreal Engine | EULA](https://www.unrealengine.com/en-US/eula)
 
